@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RoyalVillas - Our Team</title>
+
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor_logo">
+      <figure class="logo">
+        <img src="imagenes/logo.jpg" alt="RoyalVillas">
+      </figure>
+    </div>
+  </header>
+
+ 
+  <main class="principal">
+    <section class="equipo">
+   
+      <article class="columna_texto">
+        <p class="subtitulo">Our Team</p>
+        <h2 class="titulo_principal">A Dedicated Team of Experts</h2>
+
+        <p class="parrafo_grande">
+          Passion, experience and a fierce commitment to education are the cornerstones
+          of our success in the beauty industry.
+        </p>
+
+        <p class="parrafo">
+          We believe that being the largest SPA in the area is not enough in itself to satisfy the needs
+          of our customers. For this reason we have built up a staff of specialized professionals who are proud
+          to welcome you to our hotel, present What We Do, listen to your needs and guarantee well-being and
+          relaxation during your stay at our SPA Resort.
+        </p>
+
+        <p class="parrafo">
+          Everyone in our team is a certified specialist capable of delivering a unique service of
+          high quality you won’t find anywhere else in modern spa and resort industry.
+        </p>
+<br>
+        <a href="#" class="btn_modal" id="abrir_modal">
+          MODAL
+          <i class="fa-solid fa-list"></i>
+        </a>
+      </article>
+
+      
+      <article class="columna_personas">
+        <div class="tarjeta_persona">
+          <figure class="foto_persona">
+            <img src="imagenes/foto1.jpg" alt="Jessica Cooper">
+          </figure>
+          <h3>Jessica Cooper</h3>
+          <p class="puesto">Esthetician</p>
+          <div class="redes">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+          </div>
+          <a href="#" class="btn_contacto">GET IN TOUCH</a>
+        </div>
+
+        <div class="tarjeta_persona">
+          <figure class="foto_persona">
+            <img src="imagenes/foto2.jpg" alt="Robert Wagner">
+          </figure>
+          <h3>Robert Wagner</h3>
+          <p class="puesto">Hairdresser</p>
+          <div class="redes">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+          </div>
+          <a href="#" class="btn_contacto">GET IN TOUCH</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+
+  <section id="modal" class="fondomodal">
+    <div class="ventana_modal">
+      <a href="#" id="cerrar_modal" class="cerrar_modal">
+        <i class="fa-solid fa-xmark"></i>
+      </a>
+
+      <h2 class="titulo_modal">Contact Us</h2>
+      <p class="texto_modal">
+        If you have any questions concerning our services, please fill out the contact form below.
+      </p>
+
+      <form class="formulario_contacto" action="#" method="post">
+        <div class="campo_form">
+          <label for="nombre">Name *</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Name *">
+        </div>
+
+        <div class="campo_form">
+          <label for="correo">E-mail *</label>
+          <input type="email" id="correo" name="correo" placeholder="E-mail *">
+        </div>
+
+        <div class="campo_form">
+          <label for="mensaje">Message *</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Message *"></textarea>
+        </div>
+
+        <button type="submit" class="btn_submit">SUBMIT</button>
+      </form>
+    </div>
+  </section>
+
+
+  <script>
+    $("#abrir_modal").click(function(e) {
+      e.preventDefault();
+      $("#modal").addClass("mostrar");
+    });
+
+    $("#cerrar_modal").click(function(e) {
+      e.preventDefault();
+      $("#modal").removeClass("mostrar");
+    });
+
+   
+    document.addEventListener("keydown", function(event) {
+      if (event.key === "Escape") {
+        $("#modal").removeClass("mostrar");
+      }
+    });
+
+    window.onclick = function(event) {
+      if (event.target.id === "modal") {
+        $("#modal").removeClass("mostrar");
+      }
+    };
+  </script>
+
+  <hr class="hrrojo">
+</body>
+</html>

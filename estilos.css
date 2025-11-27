@@ -1,0 +1,293 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f3ef;
+  color: #4a4a4a;
+}
+
+.encabezado {
+  background-color: #f5f0dd;
+  padding: 5px 60px;
+}
+
+.contenedor_logo {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.logo img {
+  width: 250px;
+  height: auto;
+}
+
+.texto_logo h1 {
+  margin: 0;
+  font-size: 26px;
+  color: #444;
+}
+
+.texto_logo p {
+  margin: 0;
+  font-size: 13px;
+  color: #888;
+}
+
+
+.principal {
+  background-color: #f5f3ef;
+}
+
+.equipo {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 0 80px;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+
+.columna_texto {
+  width: 60%;
+}
+
+.subtitulo {
+  font-style: italic;
+  color: #b8a47d;
+  margin: 0 0 10px;
+}
+
+.titulo_principal {
+  margin: 0 0 25px;
+  font-size: 40px;
+  color: #3f3f3f;
+}
+
+.parrafo_grande {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.parrafo {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+
+.btn_modal {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  padding: 12px 26px;
+  border-radius: 30px;
+  border: 2px solid #e18076;
+  color: #e18076;
+  font-weight: bold;
+  margin-top: 25px;
+  background-color: transparent;
+}
+
+.btn_modal i {
+  font-size: 16px;
+}
+
+
+.columna_personas {
+  width: 40%;
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+}
+
+.tarjeta_persona {
+  text-align: center;
+}
+
+.foto_persona img {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.tarjeta_persona h3 {
+  margin: 15px 0 5px;
+  color: #e45b4f;
+}
+
+.puesto {
+  margin: 0 0 15px;
+  font-size: 13px;
+  color: #777;
+}
+
+.redes a {
+  text-decoration: none;
+  color: #555;
+  margin: 0 5px;
+  font-size: 14px;
+}
+
+.redes a:hover {
+  color: #e45b4f;
+}
+
+.btn_contacto {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  background-color: #e45b4f;
+  color: #fff;
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+.fondomodal {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  left: 0;
+  top: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  height: 100%;
+  width: 100%;
+}
+
+
+.mostrar {
+  display: flex;
+}
+
+
+.ventana_modal {
+  background-color: #ffffff;
+  width: 70%;
+  max-width: 750px;
+  padding: 40px 50px;
+  border-radius: 3px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+
+.cerrar_modal {
+  position: absolute;
+  right: 18px;
+  top: 15px;
+  text-decoration: none;
+  color: #999;
+  font-size: 18px;
+}
+
+.cerrar_modal:hover {
+  color: #555;
+}
+
+.titulo_modal {
+  margin: 0 0 10px;
+  font-size: 30px;
+  color: #3f3f3f;
+}
+
+.texto_modal {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+
+.formulario_contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.campo_form label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 5px;
+  color: #777;
+}
+
+.campo_form input,
+.campo_form textarea {
+  width: 100%;
+  padding: 13px 18px;
+  border-radius: 30px;
+  border: 1px solid #e5e5e5;
+  background-color: #fafafa;
+  font-size: 13px;
+  outline: none;
+}
+
+.campo_form textarea {
+  border-radius: 20px;
+  resize: vertical;
+  min-height: 120px;
+}
+
+.campo_form input:focus,
+.campo_form textarea:focus {
+  border-color: #e45b4f;
+}
+
+.btn_submit {
+  align-self: flex-start;
+  margin-top: 5px;
+  padding: 10px 32px;
+  border-radius: 30px;
+  border: none;
+  background-color: #e45b4f;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hrrojo{
+  background-color: #e45b4f;
+  padding: 20px;
+}
+
+@media (max-width: 480px) {
+  .equipo {
+    flex-direction: column;
+    padding: 30px 20px 60px;
+  }
+
+  .columna_texto,
+  .columna_personas {
+    width: 100%;
+  }
+
+  .columna_personas {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .ventana_modal {
+    width: 90%;
+    padding: 30px 25px;
+  }
+  .btn_modal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 150px;
+    margin: auto;
+  }
+}
